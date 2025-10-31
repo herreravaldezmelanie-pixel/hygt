@@ -1,0 +1,123 @@
+/* ===== RESETEO BÁSICO Y FUENTES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eaf3f8; /* Un azul claro y suave */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Colores clave del CETIS 47 (Azul Oscuro y Turquesa/Cian) */
+:root {
+    --primary-color: #013c5a;   /* Azul Oscuro */
+    --secondary-color: #00bfa5; /* Turquesa/Cian */
+    --accent-color: #0b5394;    /* Azul brillante */
+}
+
+/* ===== ENCABEZADO Y TÍTULO DE LA PÁGINA ===== */
+.careers-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.careers-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.careers-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.careers-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===== SECCIÓN DE LISTADO DE CARRERAS (GRID) ===== */
+.career-list {
+    display: grid;
+    /* Crea 3 columnas en pantallas grandes, se ajusta a 2 o 1 en móvil */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    list-style: none;
+}
+
+/* ===== TARJETA INDIVIDUAL DE CARRERA ===== */
+.career-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid var(--secondary-color);
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.career-card h3 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* Estilo para los iconos/emojis */
+.career-card h3 span {
+    margin-right: 10px;
+    font-size: 1.8rem;
+    vertical-align: middle;
+}
+
+.career-card p {
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+/* Botón de información detallada */
+.btn-info {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-info:hover {
+    background-color: #00897b; /* Tono más oscuro de turquesa */
+}
+
+/* ===== PIE DE PÁGINA (Si lo incluyes en la subpágina) ===== */
+.footer-careers {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* ===== RESPONSIVE DESIGN (Ajustes para móviles) ===== */
+@media (max-width: 768px) {
+    .careers-header h1 {
+        font-size: 2rem;
+    }
+    /* El grid se ajusta automáticamente a 1 o 2 columnas por el 'minmax' */
+}
